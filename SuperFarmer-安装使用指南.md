@@ -1,6 +1,6 @@
 ## Linx下安装和使用
 
- * 下载，打开页面https://github.com/mx-pool/super-farmer/releases下载程序包。
+ * 打开[下载页面](https://github.com/mx-pool/super-farmer/releases)下载程序包。
  * 解压super_farmer_linux.tar.gz文件 (tar zxvf super_farmer_linux.tar.gz)，
  * 进入super_farmer目录（cd super_farmer)
  * 启动程序(./farmer)
