@@ -1,9 +1,9 @@
 ## 安装和使用指南
 
- * 打开[下载页面](https://github.com/mx-pool/super-farmer/releases)下载程序包super_farmer_linux.tar.gz(Linux) 或super_farmer_win_64.zip(Windows)。
- * 解压文件 (Linux: tar zxvf super_farmer_linux.tar.gz, Windows: 鼠标右键解压)，
+ * 打开[下载页面](https://github.com/mx-pool/super-farmer/releases)下载程序包, Linux为super_farmer_linux.tar.gz， Windows为 super_farmer_win_64.zip。
+ * 解压文件 (Linux: tar zxvf super_farmer_linux.tar.gz, Windows: 鼠标右键解压super_farmer_win_64.zip)，
  * 进入super_farmer目录（cd super_farmer)
- * 启动程序 (Linux: ./farmer, Windows: 双击活命令行启动程序farmer.exe)
+ * 启动程序 (Linux: ./farmer, Windows: 双击或命令行启动程序farmer.exe)
  * 提示Please add plots directory:时输入plot文件目录的完整路径，回车后可以继续输入下一个目录， 直接输入回车结束。
  * 提示Please enter FARMER_KEY: 时输入https://mxpool.org/uc/configuration 页面显示的FarmerKey。(需要先注册网站账号)
  * 程序开始运行
