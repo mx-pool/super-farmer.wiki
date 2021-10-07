@@ -4,8 +4,8 @@
  * 解压文件 (Linux: tar zxvf super_farmer_linux.tar.gz, Windows: 鼠标右键解压super_farmer_win_64.zip)，
  * 进入super_farmer目录（cd super_farmer)
  * 启动程序 (Linux: ./farmer, Windows: 双击或命令行启动程序farmer.exe)
- * 提示Please add plots directory:时输入plot文件目录的完整路径，回车后可以继续输入下一个目录， 直接输入回车结束。
- * 提示Please enter FARMER_KEY: 时输入https://mxpool.org/uc/configuration 页面显示的FarmerKey。(需要先注册网站账号)
+ * 提示"Please add plots directory: "时, 输入plot文件目录的完整路径，回车后可以继续输入下一个目录， 直接输入回车结束。
+ * 提示"Please enter FARMER_KEY: "时, 输入https://mxpool.org/uc/configuration 页面显示的FarmerKey。(需要先注册网站账号)
  * 程序开始运行
 
 ## 温馨提示
