@@ -10,7 +10,9 @@
 
 ## 输入助记词
 
-如果系统安装了chia并且已经存储助记词，则super_farmer会自动读取。 如果系统中没有，就需要执行命令导入助记词: `​farmer.exe -add` 
+如果系统安装了chia并且已经存储助记词，则super_farmer会自动读取。 
+如果系统中没有，就需要执行命令导入助记词: `​farmer.exe -add` 
+目前导入助记词功能只支持Windows版本, Linux请安装chia并使用chia命令导入。
 
 
 ## 温馨提示
