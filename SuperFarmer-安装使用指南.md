@@ -8,6 +8,9 @@
  * 提示"Please enter FARMER_KEY: "时, 输入https://mxpool.org/uc/configuration 页面显示的FarmerKey。(需要先注册网站账号)
  * 程序开始运行
 
+## 输入助记词
+
+如果系统安装了chia并且已经存储助记词，则super_farmer会自动读取。 如果系统中没有，就需要执行命令导入助记词: `​farmer.exe -add` 
 ## 温馨提示
  * 运行成功后，可以在网站(mxpool.org)后台开启活关闭分叉币的耕种
  * 默认情况chia是关闭耕种的，可以手动打开耕种开关
